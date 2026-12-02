@@ -9,6 +9,7 @@ abbr <buffer> сб активы:сбербанк:ася:виза
 abbr <buffer> сбв активы:сбербанк:вова
 abbr <buffer> шпаркасса активы:sparkasse
 abbr <buffer> вивид активы:vivid:вова:everyday
+abbr <buffer> ц24 активы:c24:вова:smartkonto
 
 abbr <buffer> евро €
 
