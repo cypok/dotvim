@@ -197,6 +197,7 @@ if has("ide")
   nmap <Leader>s <action>(Run)
   nmap <Leader>d <action>(Debug)
   nmap <Leader>r <action>(XDebugger.Hotswap.Modified.Files)
+  nmap <Leader>h <action>(ShowErrorDescription)
 
   nmap <A-K> v<action>(EditorSelectWord)
   vmap <A-K> <action>(EditorSelectWord)
